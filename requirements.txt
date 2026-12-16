@@ -1,0 +1,8 @@
+# Core runtime: dashboard + CLI
+streamlit>=1.45
+pandas>=2.1
+numpy>=1.26
+scikit-learn>=1.4
+plotly>=5.20
+nltk>=3.8
+joblib>=1.3

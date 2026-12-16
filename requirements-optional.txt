@@ -1,0 +1,5 @@
+# Optional deep-learning model (TabNet) for the readmission comparison.
+# Large download (PyTorch). Install only if you want the "TabNet" option.
+-r requirements.txt
+torch>=2.1
+pytorch-tabnet>=4.1

@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Generated data & models (rebuilt by `python -m dmdw build-warehouse` / the dashboard)
+data/*
+!data/.gitkeep
+models/
+predictions.csv
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Editors / OS
+.vscode/
+.idea/
+.claude/
+.DS_Store
+Thumbs.db
+*.ipynb_checkpoints
