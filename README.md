@@ -146,10 +146,6 @@ pytest          # tests use a temporary warehouse and never touch data/
 ruff check .
 ```
 
-## 📸 Screenshots
-
-_Add dashboard screenshots to `docs/screenshots/` and link them here._
-
 ## 📝 License
 
 [MIT](LICENSE)
